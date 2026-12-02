@@ -6,7 +6,7 @@ Plugin SLiMS untuk mengelola pengajuan surat bebas pustaka secara digital. Mahas
 - **Kompatibilitas:** SLiMS 9.5.1 atau lebih baru
 - **Author:** Agus Setyawan
 - **Repository:** [github.com/skakmat02/bebas-pustaka-digital-slims](https://github.com/skakmat02/bebas-pustaka-digital-slims)
-- **Lisensi:** GPL-3.0-or-later
+- **Lisensi:** [GPL-3.0-or-later](LICENSE.md)
 
 ## Alur Penggunaan
 

@@ -1,0 +1,17 @@
+{
+  "name": "slims/bebas-pustaka-digital",
+  "description": "Generator surat bebas pustaka SLiMS dengan verifikasi QR",
+  "type": "slims-plugin",
+  "license": "GPL-3.0-or-later",
+  "homepage": "https://github.com/skakmat02/bebas-pustaka-digital-slims",
+  "authors": [
+    {
+      "name": "Agus Setyawan",
+      "homepage": "https://github.com/skakmat02"
+    }
+  ],
+  "require": {
+    "php": ">=7.4",
+    "tecnickcom/tcpdf": "^6.6"
+  }
+}
